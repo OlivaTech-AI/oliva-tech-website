@@ -16,6 +16,7 @@ The public website of Oliva AI Limited. It is a plain static site: no build step
 | `favicon.ico`, `favicon.svg`, `apple-touch-icon.png` | Browser and phone icons |
 | `og-image.png` | Image shown when a page is shared on social media |
 | `CNAME`, `robots.txt`, `sitemap.xml` | Domain and search engine files |
+| `googlea42e0ae6980b97cc.html` | Google Search Console ownership check. Do not delete, or the site becomes unverified |
 
 Publish every file above, including the `fonts` folder.
 
