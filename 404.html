@@ -5,24 +5,38 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Page not found | Oliva AI</title>
 <meta name="robots" content="noindex">
-<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico?v=2" sizes="any">
+<link rel="icon" href="/favicon.svg?v=2" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2">
 <style>
-@font-face { font-family: "Fraunces"; font-weight: 100 900; font-display: swap; src: url("/fonts/fraunces-latin.woff2") format("woff2"); }
+@font-face { font-family: "Outfit"; font-weight: 100 900; font-display: swap; src: url("/fonts/outfit-latin.woff2") format("woff2"); }
 @font-face { font-family: "Instrument Sans"; font-weight: 400 700; font-display: swap; src: url("/fonts/instrument-sans-latin.woff2") format("woff2"); }
-body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: #14152b; color: #f4f6fb; font: 1.0625rem/1.6 "Instrument Sans", system-ui, sans-serif; padding: 24px; box-sizing: border-box; }
-main { max-width: 34rem; }
-h1 { font: 500 clamp(2.4rem, 7vw, 4rem)/1.05 "Fraunces", Georgia, serif; margin: 0 0 18px; letter-spacing: -0.02em; }
-p { color: #aab0cc; margin: 0 0 28px; }
-a { display: inline-flex; align-items: center; min-height: 46px; padding: 0 22px; border-radius: 999px; background: #1fc4ac; color: #14152b; font-weight: 600; text-decoration: none; }
-a:hover { background: #3ad7c0; }
-a:focus-visible { outline: 3px solid #f4a62a; outline-offset: 3px; }
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; min-height: 100vh; display: grid; place-items: center; padding: 24px; background: #fff; color: #1a1a2e; font: 1.0625rem/1.65 "Instrument Sans", system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
+main { max-width: 34rem; text-align: center; }
+.logo { display: inline-block; margin-bottom: 48px; }
+.logo svg { height: 36px; width: auto; display: block; }
+.code { font: 600 .8rem/1 "Outfit", sans-serif; letter-spacing: .16em; text-transform: uppercase; color: #007a5f; }
+h1 { font: 600 clamp(2.2rem, 6vw, 3.2rem)/1.08 "Outfit", system-ui, sans-serif; letter-spacing: -0.03em; margin: 14px 0 16px; }
+p { color: #5b6472; margin: 0 0 32px; }
+.btn { display: inline-flex; align-items: center; min-height: 48px; padding: 0 24px; border-radius: 999px; background: #007a5f; color: #fff; font-weight: 600; text-decoration: none; }
+.btn:hover { background: #00604b; }
+a:focus-visible { outline: 3px solid #00896b; outline-offset: 3px; }
 </style>
 </head>
 <body>
 <main>
+  <a class="logo" href="/" aria-label="Oliva AI, home">
+    <svg viewBox="12 -2 236 80" aria-hidden="true">
+      <path d="M100 6H60A29 32 0 1 1 40 7" fill="none" stroke="#00896B" stroke-width="12"/>
+      <text x="86" y="60" font-family="Outfit, sans-serif" font-size="52" font-weight="800" fill="#00896B" letter-spacing="-2.5">liva</text>
+      <text x="184" y="60" font-family="Outfit, sans-serif" font-size="52" font-weight="800" fill="#00896B" letter-spacing="-2.5">AI</text>
+    </svg>
+  </a>
+  <p class="code">Error 404</p>
   <h1>We couldn't find that page.</h1>
-  <p>It may have moved, or the link may be mistyped. Everything about Oliva AI is on our home page.</p>
-  <a href="/">Go to the home page</a>
+  <p>It may have moved, or the link may be mistyped.</p>
+  <a class="btn" href="/">Back to the home page</a>
 </main>
 </body>
 </html>
