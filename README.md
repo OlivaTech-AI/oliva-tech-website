@@ -12,7 +12,7 @@ The public website of Oliva AI Limited. It is a plain static site: no build step
 | `404.html` | Page shown for broken links |
 | `styles.css` | Shared design for all pages |
 | `site.js` | Shared menu and header behaviour |
-| `fonts/` | Outfit and Instrument Sans, self-hosted |
+| `fonts/` | Outfit and Instrument Sans, self-hosted, with their licences (`OFL-*.txt`) |
 | `favicon.ico`, `favicon.svg`, `apple-touch-icon.png` | Browser and phone icons |
 | `og-image.png` | Image shown when a page is shared on social media |
 | `CNAME`, `robots.txt`, `sitemap.xml` | Domain and search engine files |
@@ -35,3 +35,7 @@ Publish every file above, including the `fonts` folder.
 ## Keep the privacy notice accurate
 
 The site sets no cookies and uses no analytics, and the contact form only opens the visitor's email app. If you add a form service, analytics, embedded videos or any other third-party tool, update `privacy.html` first, and add a cookie consent banner if the tool sets non-essential cookies.
+
+## Copyright
+
+© 2026 Oliva AI Limited. All rights reserved. This repository is public so the website can be hosted, but no licence is granted to reuse its content, design or code. See [`LICENSE`](LICENSE) for details and for the licences of the bundled fonts.
